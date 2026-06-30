@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5c0305/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5c0305/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金石簿九五數訣
+  date: '2015-08-29 00:55:48.451157'
+  source:
+    repository: kanripo
+    path: KR5c0305
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0305_000-HFL.yaml, hash: 'sha256:44a9f16061d11bb27b3ed297e6cef95c652c337fc41bddc40fa468f4887f6109'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0305_000-HFL.markers.yaml, hash: 'sha256:9bcfde26315ad9225f74cd221cac5c0f382768c55711fb192b71d483a622abee'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0305_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 2094
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:c7aeaaaeccf5f83341d33235aeff26df6878c501941b1acd7ac05308b2e143dd

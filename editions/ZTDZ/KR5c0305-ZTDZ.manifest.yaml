@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5c0305/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0305/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金石簿九五數訣
+  date: '2015-08-29 00:55:48.451157'
+  source:
+    repository: kanripo
+    path: KR5c0305
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0305_000-ZTDZ.yaml, hash: 'sha256:3a9565d0272dd5af88a403917062472ba45bc972a8ec8005753b9dad0a597531'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0305_000-ZTDZ.markers.yaml, hash: 'sha256:f62e077713fda93e15117747c51ee6a485d494e13d098a2cdbe1aab01944f7d0'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0305_SJB_000-190102b
+    span:
+    - body
+    - 0
+    - 2094
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:55a261750330fdad9005aadfc00bb3950ae977143251e70e16088aaaf6fde6c5
